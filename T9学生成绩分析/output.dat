@@ -1,0 +1,42 @@
+
+students sort by 数学:
+006  陈利风  45
+003  李浩  56
+005  李浩  67
+007  尚晓  78
+001  王放  78
+004  黄鹏兵  89
+002  张强  89
+
+students sort by 英语:
+006  陈利风  54
+003  李浩  66
+002  张强  67
+007  尚晓  76
+001  王放  77
+004  黄鹏兵  86
+005  李浩  88
+
+students sort by 计算机:
+006  陈利风  67
+007  尚晓  70
+005  李浩  76
+003  李浩  78
+004  黄鹏兵  85
+002  张强  88
+001  王放  90
+
+Average grade of students:
+001  王放  81.6667
+002  张强  108.556
+003  李浩  102.852
+004  黄鹏兵  120.951
+005  李浩  117.317
+006  陈利风  94.439
+007  尚晓  106.146
+
+the average grade of course"数学" is 71.7143
+the average grade of course"英语" is 73.4286
+the average grade of course"计算机" is 79.1429
+
+The result of search is: 003 李浩 数学:56  英语:66  计算机:78  
